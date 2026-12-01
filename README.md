@@ -30,6 +30,11 @@ Webp/
 | [11/11](./1111) | 브라우저 객체 (`setTimeout()`, `screen` 객체 등) | – | 눈 내리는 엘사 |
 | [11/25](./1125) | Google Apps Script 웹앱 | – | 11월 25일 저녁 신청 받기 (`lunchmenu.html`) |
 
+## 프로젝트: 구독정리
+
+흩어진 구독과 OTT를 한눈에 보고, 결제일 전에 알림을 받는 웹앱입니다.
+
+- 사이트: https://sub-tidy.pages.dev
 
 ## 사용 기술
 
